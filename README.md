@@ -1,4 +1,4 @@
-# Análise de Transações Financeiras — versão simples
+# Análise de Transações Financeiras — 
 
 ## Requisitos
 - Java JDK 17 ou superior
